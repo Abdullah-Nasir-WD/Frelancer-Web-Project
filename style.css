@@ -1,0 +1,74 @@
+.g-color{
+    color: #25A4AD;
+}
+
+.header-bg {
+    background-image: url(./Assets/Header\ img.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.footer-bg{
+    background-image: url(./Assets/Footer.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.bg-img-1{
+    background-image: url(./Assets/img-4.avif);
+    width: 420px;
+    height: 372px;
+    border-top-left-radius: 50%;
+}
+
+.bg-img-2{
+    background-image: url(./Assets/img-1.jpeg);
+    width: 420px;
+    height: 372px;
+    border-bottom-left-radius: 50%;
+
+}
+
+.bg-img-3{
+    background-image: url(./Assets/img-2.jpeg);
+    width: 420px;
+    height: 372px;
+    border-top-right-radius: 50%;
+}
+
+.bg-img-4{
+    background-image: url(./Assets/img-3.jpeg);
+    width: 420px;
+    height: 372px;
+    border-bottom-right-radius: 50%;
+
+}
+
+:hover.hover-green {
+    color: #25A4AD;
+}
+
+.my-img-2{
+    border-top-left-radius: 45%;
+}
+
+.bg-img-5{
+    background-image: url(./Assets/img-5.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+
+.bg-curve{
+    border-bottom-right-radius: 45%;
+}
+
+.arrow-radius{
+    border-radius: 45%;
+}
+
+.bg-img-6{
+    background-image: url(./Assets/img-6.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
